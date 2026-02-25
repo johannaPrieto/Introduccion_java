@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Introducción JavaScript</title>
+</head>
+<body>
+  <main class="container">
+    <h1>Ejemplo de Integración con JavaScript</h1>
+
+    <div class="card">
+      <form id="userForm" onsubmit="return false;">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" placeholder="Escribe un mensaje" rows="4"></textarea>
+
+        <div class="actions">
+          <button type="button" id="btnEnviar" class="btn primary">Enviar</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="resultado" class="result-card" aria-live="polite"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
